@@ -118,7 +118,7 @@ set tabname Masterlist
 ```
 
 ## # Project status
-The project is still in development, however it has reached a state where it's usable.
+Development is temporarily paused due to lack of time. The project is in a usable state.
 There are multiple planned features, including character detection and conversion for servers that don't use a
 UTF-8 encoding, rewriting the command prompt to not block, and more.
 
